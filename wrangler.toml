@@ -1,4 +1,4 @@
-name = "edt-dufz-node"
+name = "myapp"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
@@ -7,12 +7,12 @@ keep_vars = true
 binding = "KV"
 id = "ee716c0549d841df8080240d41bf3865"
 
+[observability]
+enabled = true
 
 
 
 
 
 
-# deploy edt.dufz.us.ci
-# build 2
-# build 3
+
